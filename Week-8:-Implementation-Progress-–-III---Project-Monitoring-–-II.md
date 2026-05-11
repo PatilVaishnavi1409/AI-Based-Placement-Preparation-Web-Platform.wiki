@@ -1,4 +1,4 @@
-# **Week 8 (06/10/2025 to 18/10/2025): Implementation Progress – III / Project Monitoring – II**
+# **Week 8: Implementation Progress – III / Project Monitoring – II**
 
 **Activities:**
 Implemented input validation and error handling.
