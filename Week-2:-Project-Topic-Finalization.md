@@ -1,5 +1,5 @@
 **# Week 2: Project Topic Finalization**
-Week 2 (04/08/2025 – 16/08/2025): Project Topic Finalization
+Week 2 : Project Topic Finalization
 Activities:
 Brainstormed multiple ideas related to education and career guidance systems.
 Finalized topic: AI Based Placement Preparation Web Platform.
