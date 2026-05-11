@@ -1,4 +1,4 @@
-## **Week 10 (03/11/2025 to 08/11/2025): Results and Discussion / Project Monitoring – III**
+## **Week 10 : Results and Discussion / Project Monitoring – III**
 
 **Results:**
 AI Based Placement Preparation Web Platform worked successfully.
