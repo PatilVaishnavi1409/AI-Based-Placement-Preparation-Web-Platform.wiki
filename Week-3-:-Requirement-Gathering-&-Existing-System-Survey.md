@@ -1,4 +1,4 @@
-**# Week 3 (18/08/2025 – 23/08/2025): Requirement Gathering & Existing System Survey**
+**# Week 3 : Requirement Gathering & Existing System Survey**
 **Activities:**
 
 Studied existing platforms such as:
