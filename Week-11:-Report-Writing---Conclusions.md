@@ -1,4 +1,4 @@
-## **Week 11 (25/11/2025 to 30/11/2025): Report Writing / Conclusions**
+## **Week 11 : Report Writing / Conclusions**
 
 **Activities:**
 Final project report prepared.
