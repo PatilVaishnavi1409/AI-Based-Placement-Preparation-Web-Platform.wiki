@@ -1,5 +1,5 @@
 **# Week 4: System & Module Design**
-Week 4 (25/08/2025 – 30/08/2025): System & Module Design
+Week 4 : System & Module Design
 **Activities:**
 Designed system architecture, ER diagram, and DFD.
 Divided project into modules:
